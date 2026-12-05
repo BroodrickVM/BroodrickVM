@@ -1,51 +1,33 @@
-# Hi there, I'm Velaphi Mudziki 👋
+# Velaphi Mudziki
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Business%20Analytics-Student-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data%20Analytics-Enthusiast-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Learner-orange?style=for-the-badge" />
-</p>
+I'm an MS in Business Analytics candidate at George Washington University with a background in actuarial science, survey research, and financial services operations. I use statistical modeling, machine learning, and visualization to turn data into findings that support decisions.
 
-## 🚀 About Me
-I am an aspiring **Business Analytics graduate student** passionate about using data to uncover insights, solve problems, and support strategic decisions.
+## Coursework
 
-My interests include:
-- Data Analytics
-- Machine Learning
-- Business Intelligence
-- Research and Survey Analysis
-- Data Storytelling
+### Responsible Machine Learning
 
-## 📚 Currently Learning
-- Data Analysis with **R** and **Python**
-- Machine Learning concepts and applications
-- SQL for querying and managing data
-- Visualization tools such as **Power BI** and **Tableau**
+- [COMPAS Analysis in Python](https://github.com/BroodrickVM/compas-r-to-python-translation) — Reproduced an R workflow in Python, including exploratory analysis, logistic regression, and model diagnostics.
+- [Assignment 2](https://github.com/BroodrickVM/Responsible-Machine-Learning-Assignment-2)
+- [Assignment 3](https://github.com/BroodrickVM/RML-Assignment-3)
+- [Assignment 4 — Generalization](https://github.com/BroodrickVM/Assignment-4_Generalization)
+- [Assignment 5 — Security](https://github.com/BroodrickVM/Assignment-5_Security)
 
-## 🛠️ Tech Stack
-**Languages:**  
-R | Python | SQL
+### Business Analytics Practicum
 
-**Tools:**  
-Excel | Power BI | Tableau | GitHub
+- [CommsAlign](https://github.com/BroodrickVM/alignment) — A team project that pairs a workplace message coach with a team communication dashboard.
 
-**Core Skills:**  
-Data Cleaning | Data Visualization | Statistical Analysis | Reporting | Research
+### Predictive Analytics
 
-## 🤝 Open to Collaborate On
-- Data analysis projects
-- Research and survey analytics
-- Business intelligence dashboards
-- Entry-level machine learning projects
+- [Predictive Analytics in R](https://github.com/BroodrickVM/Predictive-Analytics-in-R)
 
-## 📫 Contact Me
+## Technical Skills
+
+- **Languages:** Python, R, SQL
+- **Tools:** Excel, Power BI, Tableau, GitHub
+- **Methods:** Statistical modeling, machine learning, survey analysis, data visualization, and reporting
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/velaphi-broodrick-mudziki-1416191b6)
 - **Email:** velaphimudziki4@gmail.com
-
-## 😄 Pronouns
-He/Him
-
-## ⚡ Fun Fact
-Failure has been part of my journey, but giving up has never been an option.
-
----
-
+- **Pronouns:** He/Him
